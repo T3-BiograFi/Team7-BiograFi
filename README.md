@@ -1,6 +1,7 @@
 
 # 古文智能标注与解析系统
-
+pingcode邀请链接：https://pcx.cc/g/6AaskD
+pingcode地址：https://dirw20251106091405085.pingcode.com/pjm/projects/TEST/overview
 ## 项目简介
 这是一个基于T3栈的古文智能标注与解析系统，集成了荀子等先进AI模型，用于古文解析、答疑和自动实体标注。本系统旨在提高古文研究的效率和准确性，为研究者提供智能化的文本分析工具。原仓库地址：https://github.com/likekiana/T3-BiograFi
 
